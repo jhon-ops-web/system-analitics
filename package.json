@@ -1,0 +1,19 @@
+{
+  "name": "system-analitics",
+  "version": "1.0.0",
+  "description": "Proyecto unificado que integra CLI, registro del sistema y monitor de sistema usando módulos en Node.js",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "modulos",
+    "sistema",
+    "analitics"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
+
